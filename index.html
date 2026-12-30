@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no" />
+  <title>Blue Lock: Kaiser Impact</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="game">
+    <canvas id="field"></canvas>
+
+    <header class="hud">
+      <div class="brand">
+        <div class="brand-mark">BL</div>
+        <div><small>BLUE LOCK</small><strong>EMPEROR'S PASS</strong></div>
+      </div>
+      <div class="scoreboard">
+        <span class="team blue">BL</span>
+        <strong id="score">0</strong><i>:</i><strong id="keeperScore">0</strong>
+        <span class="team red">IS</span>
+      </div>
+      <div class="timer" id="timer">01:30</div>
+    </header>
+
+    <aside class="objective" id="objective">
+      <span>OBJETIVO</span>
+      <strong>Impacta a Ness</strong>
+    </aside>
+
+    <div class="combo" id="combo">
+      <span>IMPACTO</span>
+      <strong id="comboValue">x1</strong>
+    </div>
+
+    <section class="intro" id="intro">
+      <div class="eyebrow">BLUE LOCK · PROJECT TRAINING</div>
+      <h1><span>KAISER</span><br>EMPEROR'S PASS</h1>
+      <p>Controla a Kaiser, rompe el bloqueo y lánzale el balón a Ness.</p>
+      <button id="startBtn"><span>INICIAR PRUEBA</span><b>→</b></button>
+      <div class="keys"><kbd>WASD</kbd><span>Mover</span><kbd>SHIFT</kbd><span>Dash</span><kbd>ESPACIO</kbd><span>Impactar</span></div>
+    </section>
+
+    <section class="result" id="result">
+      <div class="eyebrow">ANÁLISIS COMPLETADO</div>
+      <h2 id="resultTitle">GOAL IMPACT</h2>
+      <p id="resultText">Una conexión imperial.</p>
+      <button id="restartBtn"><span>JUGAR DE NUEVO</span><b>↻</b></button>
+    </section>
+
+    <div class="power"><div class="power-label"><span>IMPACTO</span><b id="powerPct">100%</b></div><div class="power-track"><i id="powerFill"></i></div></div>
+
+    <div class="touch-controls" id="touchControls">
+      <div class="stick" id="stick"><i id="stickKnob"></i></div>
+      <button class="touch-dash" id="touchDash">DASH</button>
+      <button class="touch-shoot" id="touchShoot">IMPACT</button>
+    </div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
